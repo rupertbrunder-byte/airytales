@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:title" content="Airy Tails!" />
+    <meta property="og:description" content="BEYOND BALLOONS INTO MAGIC" />
+    <meta property="og:image" content="https://rednurb.ddns.net/asset/cdz.jpg" />
+    <meta property="og:url" content="https://rednurb.ddns.net/airytales.html" />
+    <title>Air Tales HOME</title>
+    <link rel="stylesheet" href="./asset/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Amatic+SC">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+body, h1, h2, h3, h4, h5, h6 {
+  font-family: 'Inter', sans-serif;
+}
+
+/* The fix is to use a modern CSS layout like Flexbox.
+    The original HTML had each product in its own container, which forced a vertical stack.
+    By adding a single parent div with `product-grid` and applying flexbox, 
+    we can make the children `.product` divs flow horizontally.
+*/
+
+.product-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+/* Styles for the new container wrapping the products */
+.product-grid {
+    display: flex;
+    flex-wrap: wrap; /* Allows items to wrap to a new line on smaller screens */
+    justify-content: center; /* Centers the products horizontally */
+    gap: 10px; /* Adds space between each product tile */
+    max-width: 1200px; /* Limits the max width of the grid on very large screens */
+    margin: 0 auto; /* Centers the entire grid container */
+	
+}
+.product-grid h5 {
+     color: white;
+	 }
+	 
+
+/* Styles for the individual product tiles */
+.product {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-color: #2a2a2a;
+    border: 1px solid #444;
+    border-radius: 8px;
+    padding: 10px;
+    max-width: 500px; /* Limits the size of each tile on larger screens */
+    width: 100%; /* Allows the tile to stretch to full width on mobile */
+    box-sizing: border-box;
+	
+}
+
+.product h4 {
+    color: white; /* You can change this to any color you like */
+}
+
+.product p {
+    color: white; /* You can change this to any color you like */
+}
+
+/* Styles for the images within the product tiles */
+.product img {
+    width: 100%;
+    height: auto;
+    max-height: 250px; /* Keeps image heights consistent and manageable */
+    object-fit: cover; /* Ensures images fill their space without stretching */
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.product-img {
+    width: 100%;
+    height: auto;
+    max-height: 250px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.hidden {
+    display: none;
+}
+
+.pack-table td, th {
+  color: white;
+}
+</style>
+</head>
+<body>
+<section class="d-flex align-items-center justify-content-center text-center">
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="nav-logo">
+            <img src="./asset/logo1.png" alt="Airy Tales Logo" class="logo">
+            <span style="font-size: 35px">Airy Tales!</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html#bake-day">Bake Day Friday</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="#bakery">Shop Now</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+            <li><a href="index.html#menu">Menu</a></li>
+        </ul>
+        <button id="menu-btn" class="menu-toggle" style="font-size: 2rem; padding:0.25rem 0.5rem; background:none; border:none; cursor:pointer; float:right;">☰</button>
+    </div>
+    <ul id="mobile-menu" class="mobile-links">
+        <li><a href="index.html#bake-day">Bake Day Friday</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="#bakery">Shop Now</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><a href="index.html#menu">Menu</a></li>
+    </ul>
+</nav>
+</section>
+<div class="w3-content">
+    <h1 class="w3-center w3-xxlarge" style="margin-bottom:64px; color:white;">
+    Welcome to the Oven of Delight...
+</h1>
+</div>
+<section id="bakery">
+    <div class="category-header">
+        <h2 class="w3-center w3-xlarge" style="margin-bottom:64px; color:white;">Patties</h2>
+        <h3 class="w3-center w3-large" style="margin-bottom:64px; color:white;">Our famous savory patties, made fresh.</h3>
+    </div>
+    
+<div class="product-grid">
+    <div class="product" data-name="Beef Patty" data-price="8">
+        <a href="#" onclick="showModal('./asset/beef.jpg'); return false;" title="Click to enlarge">
+            <img src="./asset/beef.jpg" alt="Beef Patty">
+        </a>
+        <h4>Beef Patty</h4>
+        <p>$8.00</p>
+        <button onclick="addToCart(this)">Add to Cart</button>
+    </div>
+    <div class="product" data-name="Coconut Patty" data-price="6">
+        <a href="#" onclick="showModal('./asset/coco.jpg'); return false;" title="Click to enlarge">
+            <img src="./asset/coco.jpg" alt="Coconut Patty">
+        </a>
+        <h4>Coconut Patty</h4>
+        <p>$6.00</p>
+        <button onclick="addToCart(this)">Add to Cart</button>
+    </div>
+    <div class="product" data-name="Saltfish Patty" data-price="8">
+        <a href="#" onclick="showModal('./asset/saltfish.jpg'); return false;" title="Click to enlarge">
+            <img src="./asset/saltfish.jpg" alt="Saltfish Patty">
+        </a>
+        <h4>Saltfish Patty</h4>
+        <p>$8.00</p>
+        <button onclick="addToCart(this)">Add to Cart</button>
+    </div>
+	<div class="product" data-name="Chicken Patty" data-price="7">
+        <a href="#" onclick="showModal('./asset/chick.jpg'); return false;" title="Click to enlarge">
+            <img src="./asset/chick.jpg" alt="Chicken Patty">
+        </a>
+        <h4>Chicken Patty</h4>
+        <p>$7.00</p>
+        <button onclick="addToCart(this)">Add to Cart</button>
+    </div>
+</div>
+<div id="imageModal" class="modal">
+    <span class="close-btn" onclick="closeModal()">&times;</span>
+    <img class="modal-content" id="modalImage">
+</div>
+
+<hr>
+</section>
+<section id="cinnamon">
+    <div class="category-header">
+        <h2 class="w3-center w3-xlarge" style="margin-bottom:64px; color:white;">Cinnamon Rolls</h2>
+        <h3 class="w3-center w3-large" style="margin-bottom:64px; color:white;">Cinnamony for little money...</h3>
+    </div>
+    
+    <div class="product-container">
+        <div class="product" data-id="classic-roll" data-name="Classic Roll" data-price="8.00">
+            <img src="./asset/cr.jpg" alt="Classic Cinnamon Roll" class="product-img">
+            <h4>Classic Cinnamon Roll</h4>
+            <p class="description">Soft, buttery dough swirled with cinnamon sugar and topped with our creamy frosting.</p>
+            <p><strong>Starting $8.00</strong></p>
+            <button type="button" onclick="toggleDetails(this)">Customize</button>
+            <div class="product-details hidden">
+                <h5>Customize Your Order:</h5>
+                <table class="pack-table">
+                    <thead>
+                        <tr>
+                            <th>Size</th>
+                            <th>Topping</th>
+                            <th>Qty</th>
+                            <th>Price</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr data-pack="Single" data-price="8.00">
+                            <td>Single</td>
+                            <td>
+                                <select class="topping">
+                                    <option value="Frosting">Frosting</option>
+                                    <option value="No Frosting">No Frosting</option>
+                                </select>
+                            </td>
+                            <td>
+                                <select class="quantity">
+                                    <option value="0">0</option>
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                </select>
+                            </td>
+                            <td>$8.00</td>
+                            <td><button type="button" onclick="addPackToCart(this)">Add</button></td>
+                        </tr>
+                        <tr data-pack="2 Pack" data-price="15.00">
+                            <td>2 Pack</td>
+                            <td>
+                                <select class="topping">
+                                    <option value="Frosting">Frosting</option>
+                                    <option value="No Frosting">No Frosting</option>
+                                </select>
+                            </td>
+                            <td>
+                                <select class="quantity">
+                                    <option value="0">0</option>
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                </select>
+                            </td>
+                            <td>$15.00</td>
+                            <td><button type="button" onclick="addPackToCart(this)">Add</button></td>
+                        </tr>
+                        <tr data-pack="4 Pack" data-price="30.00">
+                            <td>4 Pack</td>
+                            <td>
+                                <select class="topping">
+                                    <option value="Frosting">Frosting</option>
+                                    <option value="No Frosting">No Frosting</option>
+                                </select>
+                            </td>
+                            <td>
+                                <select class="quantity">
+                                    <option value="0">0</option>
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                </select>
+                            </td>
+                            <td>$30.00</td>
+                            <td><button type="button" onclick="addPackToCart(this)">Add</button></td>
+                        </tr>
+                        <tr data-pack="6 Pack" data-price="45.00">
+                            <td>6 Pack</td>
+                            <td>
+                                <select class="topping">
+                                    <option value="Frosting">Frosting</option>
+                                    <option value="No Frosting">No Frosting</option>
+                                </select>
+                            </td>
+                            <td>
+                                <select class="quantity">
+                                    <option value="0">0</option>
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                </select>
+                            </td>
+                            <td>$45.00</td>
+                            <td><button type="button" onclick="addPackToCart(this)">Add</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    
+        <div class="product" data-id="cookies-n-cream" data-name="Cookies n Cream" data-price="10.00">
+            <img src="./asset/cnc.jpg" alt="Cookies n Cream" class="product-img">
+            <h4>Cookies n' Cream</h4>
+            <p class="description">A fun twist on the traditional cinnamon roll, loaded with crushed cookies and finished with a rich cream topping.</p>
+            <p><strong>Starting $10.00</strong></p>
+            <button type="button" onclick="toggleDetails(this)">Customize</button>
+            <div class="product-details hidden">
+                <h5>Customize Your Order:</h5>
+                <table class="pack-table">
+                    <thead>
+                        <tr>
+                            <th>Size</th>
+                            <th>Topping</th>
+                            <th>Qty</th>
+                            <th>Price</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr data-pack="Single" data-price="10.00">
+                            <td>Single</td>
+                            <td>
+                                <select class="topping">
+                                    <option value="Frosting">Frosting</option>
+                                    <option value="No Frosting">No Frosting</option>
+                                </select>
+                            </td>
+                            <td>
+                                <select class="quantity">
+                                    <option value="0">0</option>
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                </select>
+                            </td>
+                            <td>$10.00</td>
+                            <td><button type="button" onclick="addPackToCart(this)">Add</button></td>
+                        </tr>
+                        <tr data-pack="2 Pack" data-price="19.00">
+                            <td>2 Pack</td>
+                            <td>
+                                <select class="topping">
+                                    <option value="Frosting">Frosting</option>
+                                    <option value="No Frosting">No Frosting</option>
+                                </select>
+                            </td>
+                            <td>
+                                <select class="quantity">
+                                    <option value="0">0</option>
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                </select>
+                            </td>
+                            <td>$19.00</td>
+                            <td><button type="button" onclick="addPackToCart(this)">Add</button></td>
+                        </tr>
+                        <tr data-pack="4 Pack" data-price="36.00">
+                            <td>4 Pack</td>
+                            <td>
+                                <select class="topping">
+                                    <option value="Frosting">Frosting</option>
+                                    <option value="No Frosting">No Frosting</option>
+                                </select>
+                            </td>
+                            <td>
+                                <select class="quantity">
+                                    <option value="0">0</option>
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                </select>
+                            </td>
+                            <td>$36.00</td>
+                            <td><button type="button" onclick="addPackToCart(this)">Add</button></td>
+                        </tr>
+                        <tr data-pack="6 Pack" data-price="54.00">
+                            <td>6 Pack</td>
+                            <td>
+                                <select class="topping">
+                                    <option value="Frosting">Frosting</option>
+                                    <option value="No Frosting">No Frosting</option>
+                                </select>
+                            </td>
+                            <td>
+                                <select class="quantity">
+                                    <option value="0">0</option>
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                </select>
+                            </td>
+                            <td>$54.00</td>
+                            <td><button type="button" onclick="addPackToCart(this)">Add</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <hr>
+</section>
+
+<section id="cookies">
+  <div class="category-header">
+    <h2 class="w3-center w3-xlarge" style="margin-bottom:0; color:white;">Cookies</h2>
+    <img src="./asset/cookiemonster.jpg" alt="Cookie Monster" style="width: 175px; height: auto; display: block; margin: 0 auto; margin-bottom: 2px;">
+    <h3 class="w3-center w3-large" style="margin-bottom:32px; color:white;">Me eat cookies... </h3>
+  </div>
+  <div class="product-grid">
+    <div class="product" data-name="Cookies" data-price="12">
+      <img src="./asset/cks.jpg" alt="Cookies">
+      <h4>Cookies</h4>
+      <p>$12</p>
+      <button onclick="addToCart(this)">Add to Cart</button>
+    </div>
+  </div>
+
+  <div class="cart">
+    <h3>Your Cart</h3>
+    <table id="cartTable">
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Price</th>
+          <th>Qty</th>
+          <th>Subtotal</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+      <tfoot></tfoot>
+    </table>
+  </div>
+</section>
+
+<div style="max-width:900px; margin:20px auto; padding:10px; border-radius:8px; border:1px solid #444; background:#1a1a1a; color: #fff;">
+    <label for="deliveryZone">Select Delivery Zone:</label>
+    <select id="deliveryZone" onchange="updateCart()">
+        <option value="pickup" data-fee="0.00">No Delivery (Pickup) ($0.00)</option>
+        <option value="downtown" data-fee="5.00">Downtown ($5.00)</option>
+        <option value="out_of_town" data-fee="10.00">Out of Town ($10.00)</option>
+    </select>
+</div>
+
+<div style="text-align:center; max-width:900px; margin:10px auto;">
+    <button class="print" type="button" onclick="printCart()" style="padding:10px 20px; border-radius:6px; cursor:pointer;">Print Cart Details</button>
+</div>
+
+<section>
+<form id="orderForm" action="https://formspree.io/f/mjkopnlg" method="POST" style="max-width:900px; margin:20px auto; display:flex; flex-direction:column; gap:10px;">
+    <label for="orderNumberDisplay">Order Number:</label>
+    <input type="text" id="orderNumberDisplay" name="orderNumberDisplay" readonly>
+    <input type="hidden" id="orderNumber" name="orderNumber">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <input class="w3-input w3-padding-16 w3-border" type="datetime-local" placeholder="Date and time" required name="date" value="2025-01-01T20:00">
+    <textarea name="address" placeholder="Delivery Address" required></textarea>
+    <input type="hidden" name="cartContents" id="cartContents">
+    <div><p style="color:red; font-weight:bold; text-align:center; margin:10px 0;">
+        ⚠ Please print your receipt using the “Print Cart Details” button before submitting.<br>
+        Note: The printed receipt is NOT a confirmation of payment.
+    </p></div>
+    <button type="submit">Submit Order</button>
+</form>
+</section>
+
+<footer class="site-footer">
+    <div class="footer-container">
+        <div class="footer-left">
+            <h3>Airy Tails!</h3>
+            <p>Beyond Balloons Into Magic</p>
+        </div>
+        <div class="footer-links">
+            <a href="index.html#about">About</a>
+            <a href="index.html#menu">Menu</a>
+            <a href="#bakery">Shop</a>
+            <a href="index.html#contact">Contact</a>
+        </div>
+        <div class="footer-socials">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://www.instagram.com/airytaleskn/" target="_blank"    ><i class="fab fa-instagram"></i></a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 Airy Tails! All rights reserved.</p>
+    </div>
+</footer>
+
+<div id="message-box" class="message-box">
+    <p id="message-text"></p>
+    <button onclick="this.parentElement.style.display='none'">OK</button>
+</div>
+<script>
+// Your JavaScript remains completely untouched as requested.
+// ====== CART LOGIC ======
+let cart = JSON.parse(localStorage.getItem('airyTailsCart')) || [];
+let hasPrinted = false;
+
+// Save cart to localStorage
+function saveCart() {
+    localStorage.setItem('airyTailsCart', JSON.stringify(cart));
+}
+
+// Generate order number
+function generateOrderNumber() {
+    const orderNumber = "ORD-" + Math.floor(Math.random() * 1000000);
+    document.getElementById('orderNumberDisplay').value = orderNumber;
+    document.getElementById('orderNumber').value = orderNumber;
+}
+
+// Add product to cart (for non-customizable products)
+function addToCart(button) {
+    const product = button.closest('.product');
+    const name = product.dataset.name;
+    const price = parseFloat(product.dataset.price);
+
+    let existing = cart.find(i => i.name === name);
+    if(existing) existing.quantity++;
+    else cart.push({name, price, quantity:1});
+
+    saveCart();
+    updateCart();
+}
+
+// Update cart table
+function updateCart() {
+    const tbody = document.querySelector('#cartTable tbody');
+    tbody.innerHTML = '';
+    let subtotal = 0;
+
+    cart.forEach((item, index) => {
+        const itemSubtotal = item.price * item.quantity;
+        subtotal += itemSubtotal;
+        const tr = document.createElement('tr');
+        tr.innerHTML = `
+            <td>${item.name}</td>
+            <td>$${item.price.toFixed(2)}</td>
+            <td><input type="number" min="1" value="${item.quantity}" onchange="changeQty(${index}, this.value)"></td>
+            <td>$${itemSubtotal.toFixed(2)}</td>
+            <td><button type="button" class="remove" onclick="removeItem(${index})">Remove</button></td>
+        `;
+        tbody.appendChild(tr);
+    });
+
+    const deliveryZoneSelect = document.getElementById('deliveryZone');
+    const deliveryFee = deliveryZoneSelect ? parseFloat(deliveryZoneSelect.selectedOptions[0].dataset.fee) : 0;
+    const total = subtotal + deliveryFee;
+
+    const tfoot = document.querySelector('#cartTable tfoot');
+    tfoot.innerHTML = `
+        <tr>
+            <td colspan="3" style="text-align:right;"><strong>Item Subtotal:</strong></td>
+            <td colspan="2">$${subtotal.toFixed(2)}</td>
+        </tr>
+        <tr>
+            <td colspan="3" style="text-align:right;"><strong>Delivery Fee:</strong></td>
+            <td colspan="2">$${deliveryFee.toFixed(2)}</td>
+        </tr>
+        <tr>
+            <td colspan="3" style="text-align:right;"><strong>Total:</strong></td>
+            <td colspan="2">$${total.toFixed(2)}</td>
+        </tr>
+    `;
+}
+
+// Change quantity
+function changeQty(index, value) {
+    cart[index].quantity = parseInt(value);
+    saveCart();
+    updateCart();
+}
+
+// Remove item
+function removeItem(index) {
+    cart.splice(index, 1);
+    saveCart();
+    updateCart();
+}
+
+// ====== PRINT CART ======
+function printCart() {
+    if(cart.length === 0){
+        displayMessage("Your cart is empty and cannot be printed.");
+        return;
+    }
+    hasPrinted = true;
+
+    const orderNumber = document.getElementById('orderNumberDisplay').value;
+    const deliveryInfo = document.getElementById('deliveryZone').selectedOptions[0].text;
+    
+    const printContents = `
+        <h2>Airy Tails Cart Receipt</h2>
+        <p><strong>Order Number:</strong> ${orderNumber}</p>
+        <p><strong>Delivery/Pickup:</strong> ${deliveryInfo}</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>Price</th>
+                    <th>Qty</th>
+                    <th>Subtotal</th>
+                </tr>
+            </thead>
+            <tbody>
+                ${cart.map(item => `
+                    <tr>
+                        <td>${item.name}</td>
+                        <td>$${item.price.toFixed(2)}</td>
+                        <td>${item.quantity}</td>
+                        <td>$${(item.price*item.quantity).toFixed(2)}</td>
+                    </tr>
+                `).join('')}
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="3" style="text-align:right;"><strong>Item Subtotal:</strong></td>
+                    <td>$${cart.reduce((sum,i)=>sum+i.price*i.quantity,0).toFixed(2)}</td>
+                </tr>
+                <tr>
+                    <td colspan="3" style="text-align:right;"><strong>Delivery Fee:</strong></td>
+                    <td>$${parseFloat(document.getElementById('deliveryZone').selectedOptions[0].dataset.fee).toFixed(2)}</td>
+                </tr>
+                <tr>
+                    <td colspan="3" style="text-align:right;"><strong>Total:</strong></td>
+                    <td>$${(cart.reduce((sum,i)=>sum+i.price*i.quantity,0)+parseFloat(document.getElementById('deliveryZone').selectedOptions[0].dataset.fee)).toFixed(2)}</td>
+                </tr>
+            </tfoot>
+        </table>
+    `;
+
+    const printWindow = window.open('', '', 'height=600,width=800');
+    printWindow.document.write('<html><head><title>Print Receipt</title>');
+    printWindow.document.write('<style>body{font-family:sans-serif}table{width:100%;border-collapse:collapse}th,td{border:1px solid #ccc;padding:6px;text-align:left}</style>');
+    printWindow.document.write('</head><body>');
+    printWindow.document.write(printContents);
+    printWindow.document.write('</body></html>');
+    printWindow.document.close();
+    printWindow.print();
+}
+
+// ====== CUSTOM MESSAGE BOX ======
+function displayMessage(message) {
+    const msgBox = document.getElementById('message-box');
+    document.getElementById('message-text').innerText = message;
+    msgBox.style.display = 'block';
+}
+
+// ====== FORM SUBMISSION ======
+document.getElementById('orderForm').addEventListener('submit', function(event){
+    // --- FIX 1: Check for empty cart
+    if (cart.length === 0) {
+        event.preventDefault();
+        displayMessage("Your cart is empty. Please add items before submitting your order.");
+        return;
+    }
+
+    // --- FIX 2: Enforce printing more robustly
+    if (!hasPrinted) {
+        event.preventDefault();
+        displayMessage("⚠ We recommend printing your receipt before submitting.\nTo proceed without printing, click 'Submit Order' again.");
+        // Set a flag to allow the next submission
+        this.setAttribute('data-allow-resubmit', 'true');
+        return;
+    }
+
+    // If the flag is set, reset it and allow submission to continue
+    if (this.getAttribute('data-allow-resubmit') === 'true') {
+        this.removeAttribute('data-allow-resubmit');
+    }
+
+    const deliveryFee = parseFloat(document.getElementById('deliveryZone').selectedOptions[0].dataset.fee);
+    const subtotal = cart.reduce((sum,i)=>sum+i.price*i.quantity,0);
+    const total = subtotal + deliveryFee;
+
+    let formatted = "Item | Qty | Price | Subtotal\n---------------------------------\n";
+    cart.forEach(item=>{
+        formatted += `${item.name} | ${item.quantity} | $${item.price.toFixed(2)} | $${(item.price*item.quantity).toFixed(2)}\n`;
+    });
+    formatted += "---------------------------------\n";
+    formatted += `Item Subtotal: $${subtotal.toFixed(2)}\nDelivery Fee: $${deliveryFee.toFixed(2)}\nTotal: $${total.toFixed(2)}\nOrder Number: ${document.getElementById('orderNumber').value}\n`;
+
+    document.getElementById('cartContents').value = formatted;
+
+    // Clear cart after a short delay
+    setTimeout(()=>{
+        cart = [];
+        saveCart();
+        updateCart();
+        hasPrinted = false;
+        generateOrderNumber();
+    }, 500);
+});
+
+// ====== CUSTOMIZATION LOGIC FIXES ======
+
+/**
+ * Toggles the visibility of the product-details section.
+ * This is called by the 'Customize' button.
+ */
+function toggleDetails(button) {
+    const product = button.closest('.product');
+    const details = product.querySelector('.product-details');
+    if (details) {
+        details.classList.toggle('hidden'); 
+    }
+}
+
+/**
+ * Adds customized pack to cart.
+ * This is called by the 'Add' buttons inside the customization tables.
+ */
+function addPackToCart(button) {
+    const row = button.closest("tr");
+    const product = button.closest(".product");
+    const name = product.getAttribute("data-name");
+    const pack = row.getAttribute("data-pack");
+    const price = parseFloat(row.getAttribute("data-price"));
+    const quantityElement = row.querySelector(".quantity-input") || row.querySelector(".quantity");
+    const qty = parseInt(quantityElement.value);
+    const topping = row.querySelector(".topping").value;
+
+    if (qty > 0) {
+        const itemName = `${name} - ${pack} (${topping})`;
+        // FIX: Always push a new item instead of updating an existing one.
+        cart.push({ name: itemName, price: price, quantity: qty });
+        saveCart();
+        updateCart();
+    } else {
+        displayMessage("Please select a quantity before adding. If you continue to have errors contact Akeda to complete your order.");
+    }
+}
+
+
+// ====== INITIALIZATION AND EVENT LISTENERS ======
+document.addEventListener("DOMContentLoaded", function(){
+    // Cart and Order Number init
+    updateCart();
+    generateOrderNumber();
+
+    // Mobile Menu Toggle init
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('active');
+    });
+
+    // Image Click Handler (for the first Cinnamon Roll image)
+    document.querySelectorAll(".product-img").forEach(img => {
+        img.addEventListener("click", () => {
+            const product = img.closest(".product");
+            const details = product.querySelector(".product-details");
+            if (details) {
+                // Uses the same toggle logic as the button
+                details.classList.toggle("hidden");
+            }
+        });
+    });
+});
+</script>
+<script>
+function showModal(imageUrl) {
+    const modal = document.getElementById("imageModal");
+    const modalImage = document.getElementById("modalImage");
+
+    modal.style.display = "block";
+    modalImage.src = imageUrl;
+}
+
+function closeModal() {
+    const modal = document.getElementById("imageModal");
+    modal.style.display = "none";
+}
+</script>
+</body>
+</html>

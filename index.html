@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:title" content="Airy Tails!" />
+    <meta property="og:description" content="BEYOND BALLOONS INTO MAGIC" />
+    <meta property="og:image" content="https://rednurb.ddns.net/asset/cdz.jpg" />
+    <meta property="og:url" content="https://rednurb.ddns.net/airytales.html" />
+    <title>Air Tales HOME</title>
+    <link rel="stylesheet" href="./asset/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Amatic+SC">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+	
+<style>
+	.bgimg {
+	  background-repeat: no-repeat;
+	  background-size: cover;
+	  background-image: url("asset/1bg2.jpg");
+	  min-height: 100vh;
+	  background-position: center center;
+	}
+	
+body, h1, h2, h3, h4, h5, h6 {
+  font-family: 'Inter', sans-serif;
+}
+
+
+.bg-menu {
+  background-image: url("./asset/menu.jpg"); /* path to your image */
+  background-size: cover;      /* make it cover the whole section */
+  background-position: center; /* keep it centered */
+  background-repeat: no-repeat;
+  color: white; /* optional: makes text visible on dark images */
+  border-radius: 8px; /* optional: rounded edges */
+}
+
+.bg-menu p {
+   padding: 0 20px 0 20px;
+}
+</style>	
+</head>
+<body>
+<section class="d-flex align-items-center justify-content-center text-center">
+<!-- Navigation -->
+<nav class="navbar">
+  <div class="nav-container">
+    <!-- Logo -->
+    <div class="nav-logo">
+      <img src="./asset/logo1.png" alt="Airy Tales Logo" class="logo">
+      <span style="font-size: 32px">Airy Tales!</span>
+    </div>
+ 
+<!-- Desktop Links -->
+    <ul class="nav-links">
+      <li><a href="#bake-day">Bake Day Friday</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="cart2.html#bakery">Shop Now</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#menu">Menu</a></li>
+    </ul>
+
+    <!-- Mobile toggle button -->
+    <button id="menu-btn" class="menu-toggle" style="font-size: 2rem; padding:0.25rem 0.5rem; background:none; border:none; cursor:pointer; float:right;">☰</button>
+
+     </div>
+
+  <!-- Mobile Links -->
+  <ul id="mobile-menu" class="mobile-links">
+    <li><a href="#bake-day">Bake Day Friday</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="cart2.html#bakery">Shop Now</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#menu">Menu</a></li>
+  </ul>
+</nav>
+</section>
+
+  <div class="parallax">
+	  <img src="./asset/cdz.jpg" alt="Airy Tales Logo" class="logo">
+  </div>	
+
+
+<header id="bake-day" class="bgimg">
+		<h1>Bake Day Friday</h1>
+		<p style="text-align: center;">Freshly baked goods available every Friday!</p>
+		<h2><a href="cart2.html" class="btn-market" role="button">Shop Now</a></h2>
+</header>
+<!-- Menu Container -->
+<div class="w3-container w3-black w3-padding-64 w3-medium" id="menu">
+  <div class="w3-content">
+  
+    <h1 class="w3-center w3-jumbo" style="margin-bottom:64px">MENU</h1>
+    <h2 class="w3-center w3-small"style="margin-bottom:32px"> All Prices in EC Dollars</h2>
+    <div class="w3-row w3-center w3-border w3-border-dark-grey">
+      <a href="javascript:void(0)" onclick="openMenu(event, 'Patty');" id="myLink">
+        <div class="w3-col s4 tablink w3-padding-large w3-hover-red">Patty</div>
+      </a>
+      <a href="javascript:void(0)" onclick="openMenu(event, 'Pastry');">
+        <div class="w3-col s4 tablink w3-padding-large w3-hover-red">Pastry</div>
+      </a>
+      <a href="javascript:void(0)" onclick="openMenu(event, 'Balloons');">
+        <div class="w3-col s4 tablink w3-padding-large w3-hover-red">Balloons</div>
+      </a>
+    </div>
+
+    <div id="Patty" class="w3-container menu w3-padding-32 w3-white bg-menu">
+      <p class="w3-text-white">Coconut <span class="w3-right w3-tag w3-dark-grey w3-round">$7.50</span></p>
+      <hr>
+<p class="w3-text-white">Beef <span class="w3-right w3-tag w3-dark-grey w3-round">$8.50</span></p>
+      <hr>
+<p class="w3-text-white">Vegetables <span class="w3-right w3-tag w3-dark-grey w3-round">$8.00</span></p>
+      <hr>
+<p class="w3-text-white">Chicken <span class="w3-right w3-tag w3-dark-grey w3-round">$6.50</span></p>
+      <hr>
+
+<p class="w3-text-white">Saltfish<span class="w3-right w3-tag w3-dark-grey w3-round">$8.00</span></p><hr>
+
+<p class="w3-text-white">Tuna<span class="w3-right w3-tag w3-dark-grey w3-round">$7.00</span></p>
+<hr>
+    </div>
+	
+	<div id="Pastry" class="w3-container menu w3-padding-32 w3-white bg-menu">
+      <h2>Cinnamon Buns <br><span class="w3-tag w3-grey w3-round w3-large">With or Without Frost</span></h2>
+      <p class="w3-text-white">Singles <span class="w3-right w3-tag w3-dark-grey w3-round">$8.00</span></p>
+	  
+	  <p><a href="cart2.html#classic-roll" class="w3-text-white">See Packages </a><span><a href="cart2.html#classic-roll" class="w3-right w3-tag w3-dark-grey w3-round">See Package</a></span></p>
+	  
+      <hr>
+   
+      <h2><b>Cookies</b> </h2>
+      <p class="w3-text-white">Chocolate Chips <span class="w3-right w3-tag w3-dark-grey w3-round">$8.50</span></p>
+      <hr>
+      
+      <h2><b>Cookie Cakes</b> </h2>
+      <p class="w3-text-white">Chocolate Chips <span class="w3-right w3-tag w3-dark-grey w3-round">$9.50</span></p>
+      <hr>
+
+    </div>
+	
+	<div id="Balloons" class="w3-container menu w3-padding-32 w3-white">
+      <h2><b>Balloons</b> <span class="w3-tag w3-grey w3-round">Seasonal</span></h2>
+      <p class="w3-text-grey">I'm a know it all, just ask me.</p>
+      <hr>
+
+    </div><br>
+</div>
+</div>
+<!-- About Container -->
+<section id="about">
+<div class="w3-container w3-padding-64 w3-red w3-grayscale w3-xlarge">
+  <div class="w3-content">
+    <h1 class="w3-center w3-jumbo" style="margin-bottom:64px">About</h1>
+    <p>On a rainy February night in 2000, Akeda’s sweet tooth couldn’t be tamed. With no shop open to answer her craving, she turned to her cupboard, conjured a treat, and from that spark Airy Tales! was born. The oven has been glowing ever since. True story.</p>
+    <p><strong>The Chef?</strong> Keda<img src="/w3images/chef.jpg" style="width:150px" class="w3-circle w3-right" alt=""></p>
+    <p>Very proud to serve you and the community.</p>
+    <img src="/w3images/onepage_restaurant.jpg" style="width:100%" class="w3-margin-top w3-margin-bottom" alt="">
+    <h1><b>Opening Hours</b></h1>
+    
+    <div class="w3-row">
+      <div class="w3-col s6">
+        <p>Mon & Tue CLOSED</p>
+       <p>Wednesday Closed</p>
+        <p>Thursday Closed</p>
+      </div>
+      <div class="w3-col s6">
+        <p>Friday Open All Day</p>
+        <p>Saturday Closed</p>
+        <p>Sunday Closed</p>
+      </div>
+    </div>
+    
+  </div>
+</div>
+</section>
+<!-- Contact -->
+<section id="contact" >
+<div class="w3-container w3-padding-64 w3-blue-grey w3-grayscale-min w3-xlarge">
+  <div class="w3-content">
+    <h1 class="w3-center w3-jumbo" style="margin-bottom:64px">Contact</h1>
+    <p>Find us at Pine Garden, Shadwell, St. Kitts or call us at +1 (869) 669-7439</p>
+    <p><span class="w3-tag">FYI!</span> We offer all your balloons and sugar fixes you will ever need! We understand your needs and taste.</p>
+    <p class="w3-xxlarge"><strong>Advance Orders </strong>ask for today's special or just send us a message:</p>
+    <form action="https://formspree.io/f/mjkopnlg" method="POST">
+  <p>
+    <input class="w3-input w3-padding-16 w3-border" type="text" placeholder="Name" required name="Name">
+  </p>
+  <p>
+    <input class="w3-input w3-padding-16 w3-border" type="email" placeholder="Email" required name="Email">
+  </p>
+  <p>
+    <input class="w3-input w3-padding-16 w3-border" type="datetime-local" placeholder="Date and time" required name="date" value="">
+  </p>
+  <p>
+    <input class="w3-input w3-padding-16 w3-border" type="text" placeholder="Message \ Special Orders" required name="Message">
+  </p>
+  <p>
+    <button class="w3-button w3-light-grey w3-block" type="submit">SEND MESSAGE</button>
+  </p>
+</form>
+  </div>
+</div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-left">
+      <h3>Airy Tails!</h3>
+      <p>Beyond Balloons Into Magic</p>
+    </div>
+    <div class="footer-links">
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="cart2.html#bakery">Shop</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="footer-socials">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      <a href="https://www.instagram.com/airytaleskn/" target="_blank"   ><i class="fab fa-instagram"></i></a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2025 Airy Tails! All rights reserved.</p>
+  </div>
+</footer>
+
+
+  <!-- Font Awesome for social icons -->
+<style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</style>
+
+<script>
+// ===== Mobile Menu Toggle =====
+document.addEventListener('DOMContentLoaded', () => {
+  const menuBtn = document.getElementById('menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  menuBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('active');
+  });
+
+  // ===== Tab Menu Logic =====
+  const tablinks = document.querySelectorAll('.tablink');
+  const tabcontents = document.querySelectorAll('.tabcontent');
+
+  tablinks.forEach(button => {
+    button.addEventListener('click', () => {
+      const tabId = button.dataset.tab;
+
+      // Hide all tab contents
+      tabcontents.forEach(tc => tc.style.display = 'none');
+
+      // Remove active from all buttons
+      tablinks.forEach(tb => tb.classList.remove('w3-red'));
+
+      // Show selected
+      document.getElementById(tabId).style.display = 'block';
+      button.classList.add('w3-red');
+    });
+  });
+
+  // Auto-click first tab
+  if(tablinks.length) tablinks[0].click();
+});
+</script>
+<script>
+//Tab Menu
+function openMenu(evt, menuName) {
+  var i, x, tablinks;
+  // Hide all menus
+  x = document.getElementsByClassName("menu");
+  for (i = 0; i < x.length; i++) {
+    x[i].style.display = "none";
+  }
+  // Remove highlight from all tablinks
+  tablinks = document.getElementsByClassName("tablink");
+  for (i = 0; i < tablinks.length; i++) {
+    tablinks[i].classList.remove("w3-red");
+  }
+  // Show the selected menu
+  document.getElementById(menuName).style.display = "block";
+  evt.currentTarget.firstElementChild.classList.add("w3-red");
+}
+
+// Auto-click the first tab on page load
+document.getElementById("myLink").click();
+</script>
+</body>
+</html>
